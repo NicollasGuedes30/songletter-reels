@@ -1050,5 +1050,30 @@
     "hora": "15:00",
     "arquivo": "imagens/2026-11-29-story-chamada/01.jpg",
     "metricoolId": 446269283
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 0,
+    "data": "2026-11-30",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-11-30-carrossel-pauta/",
+    "metricoolId": 447474248
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 3,
+    "data": "2026-11-30",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-11-30-story-chamada/01.jpg",
+    "metricoolId": 447474281
+  },
+  {
+    "tipo": "reel-print",
+    "n": 0,
+    "arquivo": "videos/evergreen-reacao-0.mp4",
+    "data": "2026-11-30",
+    "hora": "17:00",
+    "metricoolId": 447474325,
+    "obs": "reel-album sem cartas: banco do Lovable inacessível"
   }
 ]
