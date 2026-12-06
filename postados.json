@@ -1158,5 +1158,22 @@
     "hora": "15:00",
     "arquivo": "imagens/2026-12-05-story-chamada/01.jpg",
     "metricoolId": 455247466
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 0,
+    "data": "2026-12-06",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-06-carrossel-pauta/",
+    "metricoolId": 456244492,
+    "obs": "fallback do POV de domingo: banco do Lovable inacessível"
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 1,
+    "data": "2026-12-06",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-06-story-chamada/01.jpg",
+    "metricoolId": 456244499
   }
 ]
