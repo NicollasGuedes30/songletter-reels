@@ -1191,5 +1191,22 @@
     "hora": "15:00",
     "arquivo": "imagens/2026-12-07-story-chamada/01.jpg",
     "metricoolId": 457493071
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 2,
+    "data": "2026-12-08",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-08-carrossel-pauta/",
+    "metricoolId": 459098891,
+    "obs": "fallback do carrossel-cartas de terça: banco do Lovable inacessível"
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 3,
+    "data": "2026-12-08",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-08-story-chamada/01.jpg",
+    "metricoolId": 459098913
   }
 ]
