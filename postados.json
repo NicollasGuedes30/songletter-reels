@@ -1232,5 +1232,31 @@
     "hora": "17:00",
     "metricoolId": 460598821,
     "obs": "reel-album sem cartas: banco do Lovable inacessível"
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 4,
+    "data": "2026-12-10",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-10-carrossel-pauta/",
+    "metricoolId": 462166459,
+    "obs": "fallback do carrossel-cartas de quinta: banco do Lovable inacessível"
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 1,
+    "data": "2026-12-10",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-10-story-chamada/01.jpg",
+    "metricoolId": 462166491
+  },
+  {
+    "tipo": "reel-print",
+    "n": 1,
+    "arquivo": "videos/evergreen-reacao-1.mp4",
+    "data": "2026-12-10",
+    "hora": "17:00",
+    "metricoolId": 462166530,
+    "obs": "reel-album sem cartas: banco do Lovable inacessível"
   }
 ]
