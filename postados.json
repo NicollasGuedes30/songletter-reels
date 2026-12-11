@@ -1258,5 +1258,21 @@
     "hora": "17:00",
     "metricoolId": 462166530,
     "obs": "reel-album sem cartas: banco do Lovable inacessível"
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 5,
+    "data": "2026-12-11",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-11-carrossel-pauta/",
+    "metricoolId": 463702932
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 2,
+    "data": "2026-12-11",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-11-story-chamada/01.jpg",
+    "metricoolId": 463702948
   }
 ]
