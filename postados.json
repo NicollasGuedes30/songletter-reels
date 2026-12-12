@@ -1274,5 +1274,31 @@
     "hora": "15:00",
     "arquivo": "imagens/2026-12-11-story-chamada/01.jpg",
     "metricoolId": 463702948
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 0,
+    "data": "2026-12-12",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-12-carrossel-pauta/",
+    "metricoolId": 465035254,
+    "obs": "fallback do carrossel-cartas de sábado: banco do Lovable pausado"
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 3,
+    "data": "2026-12-12",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-12-story-chamada/01.jpg",
+    "metricoolId": 465035264
+  },
+  {
+    "tipo": "reel-print",
+    "n": 2,
+    "arquivo": "videos/evergreen-reacao-2.mp4",
+    "data": "2026-12-12",
+    "hora": "17:00",
+    "metricoolId": 465035276,
+    "obs": "reel-album sem cartas: banco do Lovable pausado"
   }
 ]
