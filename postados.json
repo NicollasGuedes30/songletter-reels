@@ -1359,5 +1359,21 @@
     "hora": "15:00",
     "arquivo": "imagens/2026-12-15-story-chamada/01.jpg",
     "metricoolId": 469192686
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 4,
+    "data": "2026-12-16",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-16-carrossel-pauta/",
+    "metricoolId": 470896900
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 3,
+    "data": "2026-12-16",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-16-story-chamada/01.jpg",
+    "metricoolId": 470896923
   }
 ]
