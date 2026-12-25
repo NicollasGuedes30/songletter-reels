@@ -1525,5 +1525,21 @@
     "hora": "17:00",
     "metricoolId": 483975890,
     "obs": "reel-album sem cartas: banco do Lovable pausado"
+  },
+  {
+    "tipo": "carrossel-pauta",
+    "pauta": 1,
+    "data": "2026-12-25",
+    "hora": "12:30",
+    "arquivo": "imagens/2026-12-25-carrossel-pauta/",
+    "metricoolId": 485382384
+  },
+  {
+    "tipo": "story-chamada",
+    "n": 0,
+    "data": "2026-12-25",
+    "hora": "15:00",
+    "arquivo": "imagens/2026-12-25-story-chamada/01.jpg",
+    "metricoolId": 485382394
   }
 ]
